@@ -14,15 +14,18 @@
 
 ## 🚀 Sobre mí
 
-Ingeniero de Sistemas y Computación (UTB, Cartagena) especializado en **backend, automatización y DevOps**. Actualmente soy **Líder Técnico** en [FUNDASABERES](https://fundasaberesorg.com/), donde coordino el desarrollo backend, la integración de sistemas y los pipelines de CI/CD de plataformas en producción real — desde exámenes en línea supervisados hasta sistemas de evaluación hospitalaria.
+Ingeniero de Sistemas y Computación (UTB, Cartagena) especializado en **backend, automatización y DevOps**. Hasta agosto de 2026 fui **Líder Técnico** en [FUNDASABERES](https://fundasaberesorg.com/), donde coordiné el desarrollo backend, la integración de sistemas y los pipelines de CI/CD de plataformas en producción real — desde exámenes en línea supervisados hasta sistemas de evaluación hospitalaria.
+
+**🎯 Actualmente en búsqueda activa de nuevas oportunidades** como Backend Software Engineer / Ingeniero DevOps — abierto a remoto, híbrido o presencial.
 
 Vengo del mundo de la investigación aplicada: participo en hackathons internacionales (2× ganador Hackathon de Barranquilla, finalista SAS Curiosity Cup, 2× NASA Space Apps Challenge) y soy coautor de un artículo científico en **ScienceDirect (Elsevier)** y de un paper en **IEEE** sobre observatorios solares open-source.
 
-- 🔭 Trabajando en producción en **SEFP** (procesos meritocráticos de selección de personal) y en la plataforma institucional de **FundaSaberes**.
+- 🎯 Abierto a roles de **Backend, DevOps o Automatización**.
+- 🔭 Lideré en producción **SEFP** (procesos meritocráticos de selección de personal) y la plataforma institucional de **FundaSaberes**.
 - 🌱 Profundizando en NLP aplicado a búsqueda semántica y en arquitecturas backend robustas (Unit of Work, Outbox, máquinas de estado).
 - 🛰️ Miembro del Semillero de Astronomía y Ciencia de Datos de la UTB.
-- 💬 Pregúntame sobre Python, FastAPI, pipelines de datos, CI/CD y automatización de infraestructura.
-- 📫 Cómo contactarme: **andresgarcia152000@gmail.com**
+- 💬 Hablemos de Python, FastAPI, pipelines de datos, CI/CD y automatización de infraestructura.
+- 📫 Contáctame: **andresgarcia152000@gmail.com** · [LinkedIn](https://www.linkedin.com/in/andres-felipe-garcia-teheran-b2bb4825b/)
 
 ## 🛠️ Stack
 
@@ -52,7 +55,7 @@ Vengo del mundo de la investigación aplicada: participo en hackathons internaci
 | 📊 **[Solaris](https://solariswebapp.netlify.app/dashboard)** | Análisis de rendimiento con transformadas wavelets y API para su visualización. | `Python` `Jupyter` `APIs REST` |
 | 🖥️ **WellProdSim** | Simulador multiagente con integración en tiempo real (motor Java ↔ frontend) vía WebSockets. | `ElectronJS` `Next.js` `WebSockets` |
 
-> Además lidero backend y CI/CD de dos plataformas privadas en producción real: un sistema de selección/evaluación de personal con exámenes supervisados, y un sistema de evaluación y acreditación hospitalaria — ambos para entidades territoriales en Colombia.
+> Además lideré backend y CI/CD de dos plataformas privadas en producción real: un sistema de selección/evaluación de personal con exámenes supervisados, y un sistema de evaluación y acreditación hospitalaria — ambos para entidades territoriales en Colombia.
 
 ## 📊 Estadísticas
 
